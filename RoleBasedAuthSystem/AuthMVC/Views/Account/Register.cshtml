@@ -1,0 +1,156 @@
+@{
+    Layout = null;
+}
+
+@model AuthMVC.Models.RegisterViewModel
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #30364F 60%, #ACBAC4 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .register-wrapper {
+        width: 900px;
+        height: 520px;
+        display: flex;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+        background: white;
+    }
+
+    /* LEFT */
+    .left {
+        flex: 1;
+        background: #30364F;
+        color: #F0F0DB;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 50px;
+    }
+
+    .left h1 {
+        font-size: 34px;
+        margin-bottom: 10px;
+    }
+
+    .left p {
+        color: #ACBAC4;
+        font-size: 15px;
+    }
+
+    /* RIGHT */
+    .right {
+        flex: 1;
+        background: #F0F0DB;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-box {
+        width: 300px;
+    }
+
+    .form-box h2 {
+        margin-bottom: 20px;
+        color: #30364F;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ACBAC4;
+        border-radius: 8px;
+    }
+
+    .form-control:focus {
+        outline: none;
+        border-color: #30364F;
+    }
+
+    .btn-register {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #30364F;
+        color: #F0F0DB;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-register:hover {
+        background: #22263A;
+    }
+
+    .link {
+        margin-top: 10px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .link a {
+        color: #30364F;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+</style>
+
+<div class="register-wrapper">
+
+    <!-- LEFT -->
+    <div class="left">
+        <h1>Create Account ✨</h1>
+        <p>Register as User or Staff</p>
+        <p>Admin will approve your request</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <div class="form-box">
+
+            <h2>Register</h2>
+
+            <form method="post">
+
+                <input type="text" name="Username"
+                       placeholder="Username"
+                       class="form-control" required />
+
+                <input type="password" name="Password"
+                       placeholder="Password"
+                       class="form-control" required />
+
+                <select name="Role" class="form-control">
+                    <option value="User">User</option>
+                    <option value="Staff">Staff</option>
+                </select>
+
+                <button class="btn-register">
+                    Register 🚀
+                </button>
+
+            </form>
+
+            <div class="link">
+                Already have an account?
+                <a href="/Account/Login">Login</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

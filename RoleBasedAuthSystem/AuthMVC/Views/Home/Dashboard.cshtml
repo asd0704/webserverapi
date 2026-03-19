@@ -1,0 +1,20 @@
+<h2>Dashboard</h2>
+
+<p>Welcome 🎉</p>
+
+@if (ViewBag.Role == "Admin")
+{
+    <h3 style="color:red;">Admin Panel 👑</h3>
+}
+
+else if (ViewBag.Role == "Staff")
+{
+    <h3 style="color:blue;">Staff Panel 🧑‍💼</h3>
+}
+
+else if (ViewBag.Role == "User")
+{
+    <h3 style="color:green;">User Panel 👤</h3>
+}
+
+<a href="/Account/Login">Logout</a>
